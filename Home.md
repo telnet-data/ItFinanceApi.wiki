@@ -8,9 +8,9 @@ from it_finance_api import ItFinanceApi
 api = ItFinanceApi()
 ```
 parameters:
-- `base_uri='https://api.itfinance.it/'`
+- `base_uri='https://api.itfinance.it/'` the base endpoint to call, for example a test endpoint
 - `raise_exception=True,'` if the exeptions should be raised or just ignored
-- `fiscal_code_user=None'` the fiscal code of the user
+- `fiscal_code_user=None'` the fiscal code of the user, as string
 
 ## Do login
 ``````python
